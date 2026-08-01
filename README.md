@@ -2,9 +2,6 @@
 
 <img width="1907" height="917" alt="Image" src="https://github.com/user-attachments/assets/c73226eb-d596-485a-b75e-deb0fe8ac12b" />
 
-
-
-
 ## 🌟 Enterprise-Grade AI-Powered Analytics & Business Intelligence Platform
 
 Real-Time Data Analytics Dashboard is a cutting-edge, enterprise-scale analytics ecosystem designed to transform complex data into actionable intelligence. Built using modern technologies including React, TypeScript, FastAPI, PostgreSQL, Redis, WebSockets, D3.js, and Artificial Intelligence, this platform delivers real-time monitoring, predictive analytics, intelligent automation, and advanced business intelligence capabilities within a premium SaaS-grade experience.
@@ -261,5 +258,6 @@ Machine Learning • Predictive Analytics • Anomaly Detection • Business Int
 ✅ Highly Scalable & Extensible
 ✅ Modern Glassmorphism Design System
 ✅ Designed for Large Enterprises & Startups
+
 
 **Transform raw data into strategic intelligence with a next-generation analytics platform built for the future of business, operations, and AI-driven decision making.** 🚀📊🤖
