@@ -1,263 +1,66 @@
-# 🚀 Real-Time Data Analytics Dashboard
-
-<img width="1907" height="917" alt="Image" src="https://github.com/user-attachments/assets/c73226eb-d596-485a-b75e-deb0fe8ac12b" />
-
-## 🌟 Enterprise-Grade AI-Powered Analytics & Business Intelligence Platform
-
-Real-Time Data Analytics Dashboard is a cutting-edge, enterprise-scale analytics ecosystem designed to transform complex data into actionable intelligence. Built using modern technologies including React, TypeScript, FastAPI, PostgreSQL, Redis, WebSockets, D3.js, and Artificial Intelligence, this platform delivers real-time monitoring, predictive analytics, intelligent automation, and advanced business intelligence capabilities within a premium SaaS-grade experience.
-
-Inspired by industry-leading solutions such as Grafana, Datadog, Kibana, Splunk, New Relic, and Power BI, the platform provides organizations with complete operational visibility, infrastructure observability, performance monitoring, and AI-driven decision support systems.
-
----
-
-## 🎯 Executive Intelligence Center
-
-### 📈 Business Performance Analytics
-
-* Revenue Intelligence Dashboard
-* Real-Time KPI Monitoring
-* Growth & Profitability Tracking
-* Customer Acquisition Metrics
-* Conversion Rate Analytics
-* Sales Performance Monitoring
-* Financial Trend Analysis
-* Executive Scorecards
-
-### 💡 AI-Powered Decision Making
-
-* Predictive Business Forecasting
-* Automated Trend Analysis
-* Intelligent Risk Assessment
-* Revenue Prediction Models
-* Customer Churn Prediction
-* Market Opportunity Detection
-* AI-Generated Recommendations
-* Strategic Business Insights
-
----
-
-## ⚡ Real-Time Monitoring & Observability
-
-### 🖥 Infrastructure Monitoring
-
-* Live Server Monitoring
-* CPU & Memory Utilization
-* Network Traffic Analytics
-* Storage Monitoring
-* Database Performance Metrics
-* Container Health Tracking
-* Kubernetes Cluster Monitoring
-* Cloud Resource Optimization
-
-### 🔄 Live Data Processing
-
-* WebSocket Data Streaming
-* Event-Driven Architecture
-* Real-Time Log Analytics
-* API Monitoring Dashboard
-* Service Health Monitoring
-* Distributed System Tracking
-* Microservice Performance Analysis
-* Low-Latency Data Ingestion
-
----
-
-## 🤖 Advanced Artificial Intelligence Suite
-
-### AI Analytics Engine
-
-* Machine Learning Insights
-* Predictive Forecasting Models
-* Anomaly Detection Algorithms
-* Customer Segmentation Analysis
-* Behavioral Pattern Recognition
-* Intelligent Data Classification
-* Automated Root Cause Analysis
-* Smart Business Recommendations
-
-### AI Assistant
-
-* Natural Language Queries
-* Conversational Analytics
-* Automated Report Generation
-* Intelligent Dashboard Navigation
-* Context-Aware Insights
-* Executive Summary Generation
-* Data Exploration Assistant
-* AI-Powered Search
-
----
-
-## 📊 Advanced Data Visualization Studio
-
-### Interactive Charts & Dashboards
-
-* Real-Time Line Charts
-* Multi-Axis Analytics Charts
-* Advanced Heatmaps
-* Scatter Plot Analysis
-* Treemap Visualizations
-* Radar & Polar Charts
-* KPI Gauge Components
-* Financial Performance Charts
-
-### Enterprise Visualization Tools
-
-* Geographic Intelligence Maps
-* Sankey Flow Diagrams
-* Funnel Conversion Analytics
-* Cohort Analysis Dashboards
-* Customer Journey Mapping
-* Business Process Visualization
-* Network Relationship Graphs
-* 3D Interactive Analytics
-
----
-
-## 🔐 Enterprise Security & Governance
-
-### Security Framework
-
-* JWT Authentication
-* Multi-Factor Authentication
-* Role-Based Access Control (RBAC)
-* Fine-Grained Permissions
-* End-to-End Data Encryption
-* Secure API Gateway
-* Rate Limiting Protection
-* Audit Logging System
-
-### Compliance & Governance
-
-* Data Governance Framework
-* Compliance Monitoring
-* Activity Tracking
-* Audit Trail Management
-* Security Event Monitoring
-* Risk Management Dashboard
-* Automated Compliance Reports
-* Access Control Policies
-
----
-
-## 🏢 Multi-Tenant SaaS Architecture
-
-### Enterprise Scalability
-
-* Multi-Tenant Infrastructure
-* Workspace Isolation
-* Organization Management
-* Team Collaboration Tools
-* Custom Branding Support
-* White-Label Capabilities
-* Resource Allocation Control
-* Tenant-Specific Analytics
-
-### High Availability
-
-* Auto Scaling Support
-* Load Balancing
-* Disaster Recovery
-* Automated Backups
-* Fault Tolerant Design
-* High Availability Architecture
-* Data Replication
-* Business Continuity Planning
-
----
-
-## 📑 Reporting & Automation
-
-### Smart Reporting Engine
-
-* PDF Report Generation
-* Excel Export Functionality
-* Scheduled Reports
-* Automated Report Delivery
-* Custom Report Builder
-* Executive Dashboards
-* Business Intelligence Reports
-* Data Export Management
-
-### Notification Center
-
-* Real-Time Alert System
-* Email Notifications
-* SMS Integration
-* Slack Integration
-* Microsoft Teams Support
-* Priority-Based Alerting
-* Incident Management
-* Escalation Workflows
-
----
-
-## ☁️ Cloud & DevOps Monitoring
-
-### Cloud Observability
-
-* AWS Monitoring Suite
-* Microsoft Azure Analytics
-* Google Cloud Monitoring
-* Multi-Cloud Visibility
-* Infrastructure Cost Analysis
-* Cloud Resource Optimization
-* Service Availability Monitoring
-* Cloud Security Analytics
-
-### DevOps Intelligence
-
-* CI/CD Pipeline Monitoring
-* Deployment Analytics
-* Build Performance Metrics
-* Container Observability
-* Kubernetes Dashboard
-* Application Performance Monitoring
-* Log Aggregation System
-* Infrastructure Automation
-
----
-
-## 🛠 Technology Stack
-
-### Frontend
-
-React.js • TypeScript • Vite • Tailwind CSS • Framer Motion • D3.js • Recharts
-
-### Backend
-
-Python • FastAPI • WebSockets • REST APIs
-
-### Database & Caching
-
-PostgreSQL • Redis
-
-### DevOps
-
-Docker • Docker Compose • Nginx • GitHub Actions • CI/CD
-
-### Security
-
-JWT Authentication • RBAC • Encryption • API Security
-
-### AI & Analytics
-
-Machine Learning • Predictive Analytics • Anomaly Detection • Business Intelligence • AI Recommendations
-
----
-
-## 🌍 Why This Project Stands Out
-
-✅ Billion-Dollar SaaS-Level UI/UX
-✅ Enterprise-Grade Architecture
-✅ AI-Powered Business Intelligence
-✅ Real-Time Data Processing
-✅ Cloud-Native Infrastructure
-✅ Advanced Security & Compliance
-✅ Production-Ready Deployment
-✅ Highly Scalable & Extensible
-✅ Modern Glassmorphism Design System
-✅ Designed for Large Enterprises & Startups
-
-
-**Transform raw data into strategic intelligence with a next-generation analytics platform built for the future of business, operations, and AI-driven decision making.** 🚀📊🤖
+# Real-Time Data Analytics Dashboard (learning prototype)
+
+> **Status: incomplete learning prototype — simulated data only.** This is
+> not an enterprise or production-ready analytics product. The backend
+> generates fake streaming data in memory, and the frontend source is not
+> committed to this repository (see below), so the app does not run as
+> checked in.
+
+## What is actually in this repo
+
+- `server.ts` — a single Express server with **in-memory state and random
+  data generators** (`Math.random()` throughout). Endpoints:
+  `/api/stream/data`, `/api/stream/status`, `/api/stream/toggle`,
+  `/api/etl/raw-dataset`, `/api/etl/run`, `/api/gemini/analyze`.
+  The "stream" is generated ecommerce/infrastructure/SaaS-style events;
+  counters such as total data points processed are simulated values, not
+  measured throughput.
+- A simple ETL-style transformation over the generated dataset (impute
+  missing values, drop duplicates, filter outliers, parse dates) in
+  `/api/etl/run`.
+- Optional Gemini analysis endpoint (`@google/genai`), active only when
+  `GEMINI_API_KEY` is set; no ML model is trained or served here.
+- `real-time-data-analytics-dashboard.zip` — a committed archive that
+  appears to contain the frontend. The `src/` directory itself is **not**
+  in the repo, while `index.html` loads `/src/main.tsx`, so a fresh clone
+  cannot build or run the UI without extracting that zip first.
+
+## What it does not include
+
+An earlier version of this README described a "billion-dollar SaaS-level",
+production-ready platform. None of the following are in this repository:
+
+- FastAPI, PostgreSQL, Redis, Docker, Nginx, Kubernetes, or CI/CD
+- Forecasting/churn models, anomaly detection, or a trained AI assistant
+- Multi-tenancy, JWT/MFA/RBAC authentication, or user management
+- PDF/Excel reporting, Slack/Teams/SMS alerting, maps/Sankey/3D views
+- Auto-scaling, high availability, or any real data source
+
+## Tech stack (as in `package.json`)
+
+- React 19 + TypeScript, Vite 6, Tailwind CSS 4, Recharts, Motion, Lucide,
+  react-markdown (frontend — source only inside the zip)
+- Express 4 + `tsx` dev server, esbuild server bundle
+- `@google/genai` (optional), `dotenv`
+
+## Run locally (after restoring the frontend)
+
+```bash
+# 1. Extract real-time-data-analytics-dashboard.zip so src/ exists
+npm install
+npm run dev      # tsx server.ts — port 3000
+```
+
+Other scripts: `npm run build`, `npm start`, `npm run lint`
+(`tsc --noEmit`). Copy `.env.example` to `.env` and set `GEMINI_API_KEY`
+only if you want the Gemini endpoint; never commit `.env`.
+
+## Limitations
+
+- All data is simulated; no metric shown by this app reflects a real
+  system, dataset, or model, so no accuracy/performance claims apply.
+- Frontend source missing from version control (zip only), no persistence,
+  no auth, no tests, no deployment configuration.
+- Kept as a learning/portfolio exploration of dashboard and streaming UI
+  concepts. If the frontend source is not restored properly, this repo is
+  a candidate for archiving.
