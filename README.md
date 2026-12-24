@@ -24,11 +24,6 @@
 - Optional Gemini analysis endpoint (`@google/genai`), active only when
   `GEMINI_API_KEY` is set; without a key it returns an error — nothing is
   faked. No ML model is trained or served here.
-- `real-time-data-analytics-dashboard.zip` — a legacy committed archive
-  from before the frontend source was committed. It is **not needed to run
-  the app** anymore. It has been left in place (not extracted or deleted)
-  pending the owner's decision: compare/restore the original frontend from
-  it, or delete it now that `src/` is committed.
 
 ## What it does not include
 
@@ -65,6 +60,6 @@ only if you want the Gemini endpoint; never commit `.env`.
 - All data is simulated; no accuracy/performance claims apply.
 - No persistence, no auth, no tests, no deployment configuration.
 - The committed frontend is a minimal recreation matching the server API,
-  not the original richer UI that may be inside the legacy zip.
+  not the original richer UI from before the source was committed (the legacy zip archive has been removed).
 - Kept as a learning/portfolio exploration of dashboard and streaming UI
   concepts.
